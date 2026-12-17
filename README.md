@@ -42,3 +42,7 @@ sudo apt install python3-tk
 
 ## Credits
 - Word list (`words.txt`) sourced from [dracos/valid-wordle-words.txt](https://github.com).
+
+<img width="617" height="511" alt="image" src="https://github.com/user-attachments/assets/60b4cf71-fb47-4669-8963-018d97a12d9b" />
+
+
